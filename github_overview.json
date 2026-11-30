@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T23:40:39.941Z",
+  "generated_at": "2026-11-30T06:02:47.428Z",
   "pinned_repositories": [
     {
       "name": "MetriBee",
@@ -46,10 +46,10 @@
   ],
   "curated_repository_stars": {
     "nexmoe/MetriBee": 19,
-    "nexmoe/VidBee": 11232,
+    "nexmoe/VidBee": 11234,
     "opentrends-io/opentrends": 67,
-    "nexmoe/DayBee": 432,
-    "Huanshere/VideoLingo": 19434,
+    "nexmoe/DayBee": 433,
+    "Huanshere/VideoLingo": 19436,
     "nexmoe/vscode-monitor-pro": 222
   },
   "curated_repository_created_at": {
@@ -62,12 +62,12 @@
   },
   "totals": {
     "followers": 661,
-    "stars": 37883,
+    "stars": 37888,
     "forks": 4434
   },
   "scopes": {
     "owned": {
-      "stars": 12647,
+      "stars": 12650,
       "forks": 1043,
       "count": 62,
       "repos": [
@@ -76,7 +76,7 @@
           "full_name": "nexmoe/VidBee",
           "html_url": "https://github.com/nexmoe/VidBee",
           "description": "Download video and audio from 1000+ sites, transcribe locally with speaker labels, and summarize, translate, or chat with your media using your preferred AI provider.",
-          "stargazers_count": 11232,
+          "stargazers_count": 11234,
           "forks_count": 874
         },
         {
@@ -84,7 +84,7 @@
           "full_name": "nexmoe/DayBee",
           "html_url": "https://github.com/nexmoe/DayBee",
           "description": "Desktop microphone recorder with real-time, on-device transcription, automatic audio segmentation, voice activity detection, and an MCP server for searching saved transcripts.",
-          "stargazers_count": 432,
+          "stargazers_count": 433,
           "forks_count": 43
         },
         {
@@ -146,7 +146,7 @@
       ]
     },
     "member": {
-      "stars": 19631,
+      "stars": 19633,
       "forks": 2146,
       "count": 8,
       "repos": [
@@ -155,7 +155,7 @@
           "full_name": "Huanshere/VideoLingo",
           "html_url": "https://github.com/Huanshere/VideoLingo",
           "description": "Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team | Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组",
-          "stargazers_count": 19434,
+          "stargazers_count": 19436,
           "forks_count": 2141
         },
         {
@@ -169,7 +169,7 @@
       ]
     },
     "merged": {
-      "stars": 37883,
+      "stars": 37888,
       "forks": 4434,
       "count": 144,
       "repos": [
@@ -178,7 +178,7 @@
           "full_name": "Huanshere/VideoLingo",
           "html_url": "https://github.com/Huanshere/VideoLingo",
           "description": "Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team | Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组",
-          "stargazers_count": 19434,
+          "stargazers_count": 19436,
           "forks_count": 2141
         },
         {
@@ -186,7 +186,7 @@
           "full_name": "nexmoe/VidBee",
           "html_url": "https://github.com/nexmoe/VidBee",
           "description": "Download video and audio from 1000+ sites, transcribe locally with speaker labels, and summarize, translate, or chat with your media using your preferred AI provider.",
-          "stargazers_count": 11232,
+          "stargazers_count": 11234,
           "forks_count": 874
         },
         {
@@ -226,7 +226,7 @@
           "full_name": "nexmoe/DayBee",
           "html_url": "https://github.com/nexmoe/DayBee",
           "description": "Desktop microphone recorder with real-time, on-device transcription, automatic audio segmentation, voice activity detection, and an MCP server for searching saved transcripts.",
-          "stargazers_count": 432,
+          "stargazers_count": 433,
           "forks_count": 43
         },
         {
@@ -328,8 +328,8 @@
     "contributed_to": 128
   },
   "star_sources": {
-    "owned": 12647,
-    "member": 19631,
+    "owned": 12650,
+    "member": 19633,
     "organization": 5605,
     "organizations": {
       "theme-nexmoe": 2183,
@@ -340,5 +340,5 @@
       "ComNergy": 3
     }
   },
-  "last_updated": "30 Nov 2026 · 07:40 UTC+8"
+  "last_updated": "30 Nov 2026 · 14:02 UTC+8"
 }

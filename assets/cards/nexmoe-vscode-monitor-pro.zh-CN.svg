@@ -55,7 +55,7 @@
     <rect x="18" y="68" width="110" height="48" rx="8" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
       <text x="30" y="85" font-size="9.5" font-weight="600" letter-spacing="0.6" fill="rgba(255,255,255,0.45)">STARS</text>
       <path transform="translate(30, 93.2)" d="M5.71 0L7.31 3.8L11.41 4.15L8.29 6.84L9.23 10.85L5.71 8.72L2.18 10.85L3.12 6.84L0 4.15L4.11 3.8Z" fill="#fafafa" fill-opacity="0.9"/>
-      <text x="45" y="104" font-size="14" font-weight="700" fill="#fafafa">223</text>
+      <text x="45" y="104" font-size="14" font-weight="700" fill="#fafafa">222</text>
     <rect x="138" y="68" width="110" height="48" rx="8" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
       <text x="150" y="85" font-size="9.5" font-weight="600" letter-spacing="0.6" fill="rgba(255,255,255,0.45)">FORKS</text>
       <text x="150" y="104" font-size="14" font-weight="700" fill="#fafafa">11</text>
@@ -131,7 +131,7 @@
   <rect x="28.5" y="26.5" width="47" height="47" rx="11.5" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
   <text x="28" y="99" font-size="21" font-weight="700" letter-spacing="-0.4" fill="#fafafa">Monitor Pro</text>
   <path transform="translate(28, 110.6)" d="M4.99 0L6.39 3.32L9.99 3.63L7.26 5.99L8.08 9.5L4.99 7.63L1.91 9.5L2.73 5.99L0 3.63L3.59 3.32Z" fill="rgba(255,255,255,0.62)"/>
-  <text x="41" y="120" font-size="12" font-weight="500" fill="rgba(255,255,255,0.56)">223 · 2023-10-04</text>
+  <text x="41" y="120" font-size="12" font-weight="500" fill="rgba(255,255,255,0.56)">222 · 2023-10-04</text>
   <text x="28" y="142" font-size="12.5" fill="rgba(255,255,255,0.74)"><tspan x="28" dy="0">直接在 Visual Studio Code 中监控你关</tspan><tspan x="28" dy="17">心的系统资源。</tspan></text>
   <circle class="c1akn2i4_dot c1akn2i4_dot-0" cx="31" cy="254" r="3" fill="#f85b5b" fill-opacity="0.48"/>
   <circle class="c1akn2i4_dot c1akn2i4_dot-1" cx="43" cy="254" r="3" fill="#f85b5b" fill-opacity="0.48"/>

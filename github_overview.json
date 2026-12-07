@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:53:37.187Z",
+  "generated_at": "2026-12-07T06:05:25.645Z",
   "pinned_repositories": [
     {
       "name": "MetriBee",
@@ -49,7 +49,7 @@
     "nexmoe/VidBee": 11264,
     "opentrends-io/opentrends": 67,
     "nexmoe/DayBee": 435,
-    "Huanshere/VideoLingo": 19501,
+    "Huanshere/VideoLingo": 19500,
     "nexmoe/vscode-monitor-pro": 224
   },
   "curated_repository_created_at": {
@@ -62,8 +62,8 @@
   },
   "totals": {
     "followers": 675,
-    "stars": 37990,
-    "forks": 4454
+    "stars": 37989,
+    "forks": 4455
   },
   "scopes": {
     "owned": {
@@ -146,7 +146,7 @@
       ]
     },
     "member": {
-      "stars": 19698,
+      "stars": 19697,
       "forks": 2163,
       "count": 8,
       "repos": [
@@ -155,7 +155,7 @@
           "full_name": "Huanshere/VideoLingo",
           "html_url": "https://github.com/Huanshere/VideoLingo",
           "description": "Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team | Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组",
-          "stargazers_count": 19501,
+          "stargazers_count": 19500,
           "forks_count": 2158
         },
         {
@@ -169,8 +169,8 @@
       ]
     },
     "merged": {
-      "stars": 37990,
-      "forks": 4454,
+      "stars": 37989,
+      "forks": 4455,
       "count": 145,
       "repos": [
         {
@@ -178,7 +178,7 @@
           "full_name": "Huanshere/VideoLingo",
           "html_url": "https://github.com/Huanshere/VideoLingo",
           "description": "Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team | Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组",
-          "stargazers_count": 19501,
+          "stargazers_count": 19500,
           "forks_count": 2158
         },
         {
@@ -211,7 +211,7 @@
           "html_url": "https://github.com/hitokoto-osc/hitokoto-api",
           "description": "版本：1，现行的 API 运行框架。",
           "stargazers_count": 587,
-          "forks_count": 82
+          "forks_count": 83
         },
         {
           "name": "sentences-bundle",
@@ -329,7 +329,7 @@
   },
   "star_sources": {
     "owned": 12687,
-    "member": 19698,
+    "member": 19697,
     "organization": 5605,
     "organizations": {
       "theme-nexmoe": 2182,
@@ -340,5 +340,5 @@
       "ComNergy": 3
     }
   },
-  "last_updated": "07 Dec 2026 · 07:53 UTC+8"
+  "last_updated": "07 Dec 2026 · 14:05 UTC+8"
 }

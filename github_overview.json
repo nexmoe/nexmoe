@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:13:26.034Z",
+  "generated_at": "2026-12-08T17:37:53.243Z",
   "pinned_repositories": [
     {
       "name": "MetriBee",
@@ -46,10 +46,10 @@
   ],
   "curated_repository_stars": {
     "nexmoe/MetriBee": 19,
-    "nexmoe/VidBee": 11265,
+    "nexmoe/VidBee": 11268,
     "opentrends-io/opentrends": 67,
     "nexmoe/DayBee": 435,
-    "Huanshere/VideoLingo": 19506,
+    "Huanshere/VideoLingo": 19512,
     "nexmoe/vscode-monitor-pro": 224
   },
   "curated_repository_created_at": {
@@ -61,14 +61,14 @@
     "nexmoe/vscode-monitor-pro": "2023-10-04T11:24:39Z"
   },
   "totals": {
-    "followers": 678,
-    "stars": 37996,
-    "forks": 4457
+    "followers": 679,
+    "stars": 38004,
+    "forks": 4461
   },
   "scopes": {
     "owned": {
-      "stars": 12688,
-      "forks": 1046,
+      "stars": 12691,
+      "forks": 1048,
       "count": 63,
       "repos": [
         {
@@ -76,8 +76,8 @@
           "full_name": "nexmoe/VidBee",
           "html_url": "https://github.com/nexmoe/VidBee",
           "description": "Download video and audio from 1000+ sites, transcribe locally with speaker labels, and summarize, translate, or chat with your media using your preferred AI provider.",
-          "stargazers_count": 11265,
-          "forks_count": 878
+          "stargazers_count": 11268,
+          "forks_count": 880
         },
         {
           "name": "DayBee",
@@ -146,8 +146,8 @@
       ]
     },
     "member": {
-      "stars": 19703,
-      "forks": 2164,
+      "stars": 19709,
+      "forks": 2166,
       "count": 8,
       "repos": [
         {
@@ -155,8 +155,8 @@
           "full_name": "Huanshere/VideoLingo",
           "html_url": "https://github.com/Huanshere/VideoLingo",
           "description": "Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team | Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组",
-          "stargazers_count": 19506,
-          "forks_count": 2159
+          "stargazers_count": 19512,
+          "forks_count": 2161
         },
         {
           "name": "void",
@@ -169,8 +169,8 @@
       ]
     },
     "merged": {
-      "stars": 37996,
-      "forks": 4457,
+      "stars": 38004,
+      "forks": 4461,
       "count": 145,
       "repos": [
         {
@@ -178,16 +178,16 @@
           "full_name": "Huanshere/VideoLingo",
           "html_url": "https://github.com/Huanshere/VideoLingo",
           "description": "Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team | Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组",
-          "stargazers_count": 19506,
-          "forks_count": 2159
+          "stargazers_count": 19512,
+          "forks_count": 2161
         },
         {
           "name": "VidBee",
           "full_name": "nexmoe/VidBee",
           "html_url": "https://github.com/nexmoe/VidBee",
           "description": "Download video and audio from 1000+ sites, transcribe locally with speaker labels, and summarize, translate, or chat with your media using your preferred AI provider.",
-          "stargazers_count": 11265,
-          "forks_count": 878
+          "stargazers_count": 11268,
+          "forks_count": 880
         },
         {
           "name": "plugins",
@@ -210,7 +210,7 @@
           "full_name": "hitokoto-osc/hitokoto-api",
           "html_url": "https://github.com/hitokoto-osc/hitokoto-api",
           "description": "版本：1，现行的 API 运行框架。",
-          "stargazers_count": 587,
+          "stargazers_count": 586,
           "forks_count": 83
         },
         {
@@ -321,24 +321,24 @@
     }
   },
   "activity": {
-    "commits": 19560,
+    "commits": 19591,
     "prs": 433,
     "issues": 420,
-    "total": 20413,
+    "total": 20444,
     "contributed_to": 130
   },
   "star_sources": {
-    "owned": 12688,
-    "member": 19703,
-    "organization": 5605,
+    "owned": 12691,
+    "member": 19709,
+    "organization": 5604,
     "organizations": {
       "theme-nexmoe": 2182,
       "typecho-fans": 2142,
-      "hitokoto-osc": 1128,
+      "hitokoto-osc": 1127,
       "slmnb-lab": 97,
       "mixcm": 53,
       "ComNergy": 3
     }
   },
-  "last_updated": "08 Dec 2026 · 09:13 UTC+8"
+  "last_updated": "09 Dec 2026 · 01:37 UTC+8"
 }

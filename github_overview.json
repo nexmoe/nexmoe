@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:53:42.838Z",
+  "generated_at": "2026-12-11T08:51:34.812Z",
   "pinned_repositories": [
     {
       "name": "MetriBee",
@@ -45,11 +45,11 @@
     }
   ],
   "curated_repository_stars": {
-    "nexmoe/MetriBee": 19,
-    "nexmoe/VidBee": 11277,
+    "nexmoe/MetriBee": 20,
+    "nexmoe/VidBee": 11281,
     "opentrends-io/opentrends": 67,
     "nexmoe/DayBee": 435,
-    "Huanshere/VideoLingo": 19569,
+    "Huanshere/VideoLingo": 19580,
     "nexmoe/vscode-monitor-pro": 224
   },
   "curated_repository_created_at": {
@@ -61,14 +61,14 @@
     "nexmoe/vscode-monitor-pro": "2023-10-04T11:24:39Z"
   },
   "totals": {
-    "followers": 685,
-    "stars": 38074,
-    "forks": 4467
+    "followers": 688,
+    "stars": 38091,
+    "forks": 4469
   },
   "scopes": {
     "owned": {
-      "stars": 12701,
-      "forks": 1049,
+      "stars": 12706,
+      "forks": 1050,
       "count": 63,
       "repos": [
         {
@@ -76,8 +76,8 @@
           "full_name": "nexmoe/VidBee",
           "html_url": "https://github.com/nexmoe/VidBee",
           "description": "Download video and audio from 1000+ sites, transcribe locally with speaker labels, and summarize, translate, or chat with your media using your preferred AI provider.",
-          "stargazers_count": 11277,
-          "forks_count": 880
+          "stargazers_count": 11281,
+          "forks_count": 881
         },
         {
           "name": "DayBee",
@@ -146,8 +146,8 @@
       ]
     },
     "member": {
-      "stars": 19767,
-      "forks": 2172,
+      "stars": 19779,
+      "forks": 2173,
       "count": 8,
       "repos": [
         {
@@ -155,22 +155,22 @@
           "full_name": "Huanshere/VideoLingo",
           "html_url": "https://github.com/Huanshere/VideoLingo",
           "description": "Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team | Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组",
-          "stargazers_count": 19569,
-          "forks_count": 2167
+          "stargazers_count": 19580,
+          "forks_count": 2168
         },
         {
           "name": "void",
           "full_name": "void-sdk/void",
           "html_url": "https://github.com/void-sdk/void",
           "description": null,
-          "stargazers_count": 158,
+          "stargazers_count": 159,
           "forks_count": 2
         }
       ]
     },
     "merged": {
-      "stars": 38074,
-      "forks": 4467,
+      "stars": 38091,
+      "forks": 4469,
       "count": 145,
       "repos": [
         {
@@ -178,16 +178,16 @@
           "full_name": "Huanshere/VideoLingo",
           "html_url": "https://github.com/Huanshere/VideoLingo",
           "description": "Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team | Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组",
-          "stargazers_count": 19569,
-          "forks_count": 2167
+          "stargazers_count": 19580,
+          "forks_count": 2168
         },
         {
           "name": "VidBee",
           "full_name": "nexmoe/VidBee",
           "html_url": "https://github.com/nexmoe/VidBee",
           "description": "Download video and audio from 1000+ sites, transcribe locally with speaker labels, and summarize, translate, or chat with your media using your preferred AI provider.",
-          "stargazers_count": 11277,
-          "forks_count": 880
+          "stargazers_count": 11281,
+          "forks_count": 881
         },
         {
           "name": "plugins",
@@ -258,7 +258,7 @@
           "full_name": "void-sdk/void",
           "html_url": "https://github.com/void-sdk/void",
           "description": null,
-          "stargazers_count": 158,
+          "stargazers_count": 159,
           "forks_count": 2
         },
         {
@@ -321,15 +321,15 @@
     }
   },
   "activity": {
-    "commits": 19635,
+    "commits": 19636,
     "prs": 433,
     "issues": 420,
-    "total": 20488,
+    "total": 20489,
     "contributed_to": 130
   },
   "star_sources": {
-    "owned": 12701,
-    "member": 19767,
+    "owned": 12706,
+    "member": 19779,
     "organization": 5606,
     "organizations": {
       "theme-nexmoe": 2182,
@@ -340,5 +340,5 @@
       "ComNergy": 3
     }
   },
-  "last_updated": "10 Dec 2026 · 20:53 UTC+8"
+  "last_updated": "11 Dec 2026 · 16:51 UTC+8"
 }

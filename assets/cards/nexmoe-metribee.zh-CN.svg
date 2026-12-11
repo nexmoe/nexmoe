@@ -107,7 +107,7 @@
   <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMjAgMjIwIj4KICA8ZyBmaWxsPSIjZjViNDAwIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwIDIzKSI+CiAgICA8cG9seWdvbiBwb2ludHM9IjQgMTEyIDI2IDgyIDE2IDM0IDQyIDc2IDU2IDc4IDQ4IDE0NiAyMiAxNDIiLz4KICAgIDxwb2x5Z29uIHBvaW50cz0iNjYgNzIgMTE2IDc2IDk4IDE1OCA1NiAxNDgiLz4KICAgIDxwb2x5Z29uIHBvaW50cz0iMTI4IDc3IDE2MCA4MCAxNDAgMTYyIDExMCAxNjAiLz4KICAgIDxwb2x5Z29uIHBvaW50cz0iMTcyIDgyIDE4MiA4NCAyMTggMTY2IDE1MCAxNjQiLz4KICAgIDxwYXRoIGQ9Ik04NCA2NEwxMDQgNEwxOTAgMjBMMTMwIDcwWk0xNDAgNzBMMjA2IDMwTDIxNCA2NFoiLz4KICA8L2c+Cjwvc3ZnPgo=" x="35" y="33" width="34" height="34" preserveAspectRatio="xMidYMid meet"/>
   <text x="28" y="99" font-size="21" font-weight="700" letter-spacing="-0.4" fill="#fafafa">MetriBee</text>
   <path transform="translate(28, 110.6)" d="M4.99 0L6.39 3.32L9.99 3.63L7.26 5.99L8.08 9.5L4.99 7.63L1.91 9.5L2.73 5.99L0 3.63L3.59 3.32Z" fill="rgba(255,255,255,0.62)"/>
-  <text x="41" y="120" font-size="12" font-weight="500" fill="rgba(255,255,255,0.56)">19 · 2026-10-24</text>
+  <text x="41" y="120" font-size="12" font-weight="500" fill="rgba(255,255,255,0.56)">20 · 2026-10-24</text>
   <text x="28" y="142" font-size="12.5" fill="rgba(255,255,255,0.74)"><tspan x="28" dy="0">自托管的 Google Analytics 4 数据看</tspan><tspan x="28" dy="17">板，支持实时流量、漏斗、留存、</tspan><tspan x="28" dy="17">Search Console 集成与内置 MCP 服</tspan><tspan x="28" dy="17">务。</tspan></text>
   <circle class="cv1azkp_dot cv1azkp_dot-0" cx="31" cy="254" r="3" fill="#ebaf0a" fill-opacity="0.48"/>
   <circle class="cv1azkp_dot cv1azkp_dot-1" cx="43" cy="254" r="3" fill="#ebaf0a" fill-opacity="0.48"/>

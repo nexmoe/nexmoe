@@ -8,8 +8,8 @@
 <p><img src="./assets/hero-motto.svg" alt="Intelligence, Nerve &amp; Robots." width="180" height="18"></p>
 
 <p align="left">
-  <a href="https://nexmoe.com"><img src="./assets/contact-buttons/website.svg" alt="nexmoe.com" width="160" height="36" align="absmiddle"></a>&nbsp;
-  <a href="https://x.com/nexmoe"><img src="./assets/contact-buttons/x.svg" alt="X: @nexmoe" width="140" height="36" align="absmiddle"></a>
+  <a href="https://nexmoe.com"><img src="./assets/contact-buttons/website.svg" alt="nexmoe.com" width="132" height="34" align="absmiddle"></a>&nbsp;
+  <a href="https://x.com/nexmoe"><img src="./assets/contact-buttons/x.svg" alt="X: @nexmoe" width="112" height="34" align="absmiddle"></a>
 </p>
 
 <p>I'm Nexmoe, a Gen Z builder working across product, design, and engineering. I founded VidBee and BoTab, and co-founded Viora. I make tools for AI, video, and everyday productivity, with a goal of reaching a million users.</p>

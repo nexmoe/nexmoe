@@ -6,7 +6,7 @@ so they can be selected, copied, and resized without image scaling.
 
 The Hero follows a resume-style layout without a layout table.
 The header combines a transparent identity SVG using the supported `align`
-image attribute with linked SVG outline buttons for the personal website and X.
+image attribute with linked SVG capsule buttons for the personal website (primary) and X (secondary).
 The identity image and language switch share one right-aligned paragraph, with
 the image floating left and smaller language links at the top right. The wordmark
 is outlined at 160px and cropped to its visible glyph bounds, so font bearings
@@ -19,10 +19,13 @@ The localized motto uses a separate 180 × 18px SVG, preserving its 12px text
 on narrow screens while the larger wordmark scales to fit. Both
 languages place the motto and buttons below the identity and use GitHub's native 16px
 paragraph margins, without extra blank lines before About me.
-Contact buttons use transparent SVGs from `assets/contact-buttons/`, combining
-a label, solid and hollow circular accents, and a capsule outline with neutral colors for light and dark themes.
+Contact buttons use SVGs from `assets/contact-buttons/` with a unified icon-left
+capsule grammar and clear primary/secondary hierarchy: the primary website button
+(`nexmoe.com`) is a solid filled capsule with a globe icon, while the secondary
+X button (`@nexmoe`) is a borderless soft-tonal capsule with the X brand mark.
+Both adapt to light and dark themes with neutral monochrome colors.
 Each image is wrapped in a native link with descriptive alternative text,
-so the whole button is clickable. The 36px-tall buttons use 14px labels,
+so the whole button is clickable. The 34px-tall buttons use 13.5px labels,
 sit inline with a small gap,
 and wrap naturally when space is tight.
 About me, Overview, Repositories, and Products use monochrome 24px SVG headings with a
@@ -175,7 +178,7 @@ tables. This separate guide contains implementation and data-source details.
 - `assets/products-heading[.zh-CN].svg`: matching Products heading and rule
 - `assets/repository-dates/*.svg`: small right-aligned date labels
 - `assets/icons/*`: official project and product icons, copied unchanged from their sources
-- `assets/contact-buttons/*.svg`: manually maintained Hero capsule buttons with labels and circular accents
+- `assets/contact-buttons/*.svg`: manually maintained Hero capsule buttons (solid primary website button and soft-tonal secondary X button)
 - `assets/hero-identity[.zh-CN].svg`: manually maintained borderless Hero typography
 - `assets/hero-motto[.zh-CN].svg`: localized fixed-size Hero motto
 - `assets/metribee/*.webp`: original MetriBee screenshots, copied unchanged from its repository

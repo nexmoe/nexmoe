@@ -8,8 +8,8 @@
 <p><img src="./assets/hero-motto.zh-CN.svg" alt="智慧、胆识与机器人。" width="180" height="18"></p>
 
 <p align="left">
-  <a href="https://nexmoe.com"><img src="./assets/contact-buttons/website.svg" alt="nexmoe.com" width="160" height="36" align="absmiddle"></a>&nbsp;
-  <a href="https://x.com/nexmoe"><img src="./assets/contact-buttons/x.svg" alt="X: @nexmoe" width="140" height="36" align="absmiddle"></a>
+  <a href="https://nexmoe.com"><img src="./assets/contact-buttons/website.svg" alt="nexmoe.com" width="132" height="34" align="absmiddle"></a>&nbsp;
+  <a href="https://x.com/nexmoe"><img src="./assets/contact-buttons/x.svg" alt="X: @nexmoe" width="112" height="34" align="absmiddle"></a>
 </p>
 
 <p>我是 Nexmoe，一名 Z 世代 Builder，在产品、设计与开发之间切换。我创办了 VidBee 和 BoTab，也是 Viora 的联合创始人。我围绕 AI、视频与效率打造工具，希望让一百万人用上自己做的产品。</p>

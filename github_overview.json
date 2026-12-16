@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:40:24.263Z",
+  "generated_at": "2026-12-16T23:44:29.358Z",
   "pinned_repositories": [
     {
       "name": "MetriBee",
@@ -46,10 +46,10 @@
   ],
   "curated_repository_stars": {
     "nexmoe/MetriBee": 20,
-    "nexmoe/VidBee": 11339,
+    "nexmoe/VidBee": 11340,
     "opentrends-io/opentrends": 67,
     "nexmoe/DayBee": 437,
-    "Huanshere/VideoLingo": 19655,
+    "Huanshere/VideoLingo": 19663,
     "nexmoe/vscode-monitor-pro": 224
   },
   "curated_repository_created_at": {
@@ -62,12 +62,12 @@
   },
   "totals": {
     "followers": 708,
-    "stars": 38231,
-    "forks": 4472
+    "stars": 32629,
+    "forks": 3227
   },
   "scopes": {
     "owned": {
-      "stars": 12766,
+      "stars": 12767,
       "forks": 1050,
       "count": 63,
       "repos": [
@@ -76,7 +76,7 @@
           "full_name": "nexmoe/VidBee",
           "html_url": "https://github.com/nexmoe/VidBee",
           "description": "Download video and audio from 1000+ sites, transcribe locally with speaker labels, and summarize, translate, or chat with your media using your preferred AI provider.",
-          "stargazers_count": 11339,
+          "stargazers_count": 11340,
           "forks_count": 881
         },
         {
@@ -146,7 +146,7 @@
       ]
     },
     "member": {
-      "stars": 19854,
+      "stars": 19862,
       "forks": 2177,
       "count": 8,
       "repos": [
@@ -155,7 +155,7 @@
           "full_name": "Huanshere/VideoLingo",
           "html_url": "https://github.com/Huanshere/VideoLingo",
           "description": "Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team | Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组",
-          "stargazers_count": 19655,
+          "stargazers_count": 19663,
           "forks_count": 2172
         },
         {
@@ -169,16 +169,16 @@
       ]
     },
     "merged": {
-      "stars": 38231,
-      "forks": 4472,
-      "count": 146,
+      "stars": 32629,
+      "forks": 3227,
+      "count": 71,
       "repos": [
         {
           "name": "VideoLingo",
           "full_name": "Huanshere/VideoLingo",
           "html_url": "https://github.com/Huanshere/VideoLingo",
           "description": "Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team | Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组",
-          "stargazers_count": 19655,
+          "stargazers_count": 19663,
           "forks_count": 2172
         },
         {
@@ -186,40 +186,8 @@
           "full_name": "nexmoe/VidBee",
           "html_url": "https://github.com/nexmoe/VidBee",
           "description": "Download video and audio from 1000+ sites, transcribe locally with speaker labels, and summarize, translate, or chat with your media using your preferred AI provider.",
-          "stargazers_count": 11339,
+          "stargazers_count": 11340,
           "forks_count": 881
-        },
-        {
-          "name": "plugins",
-          "full_name": "typecho-fans/plugins",
-          "html_url": "https://github.com/typecho-fans/plugins",
-          "description": "Typecho Fans插件作品目录",
-          "stargazers_count": 1902,
-          "forks_count": 591
-        },
-        {
-          "name": "hexo-theme-nexmoe",
-          "full_name": "theme-nexmoe/hexo-theme-nexmoe",
-          "html_url": "https://github.com/theme-nexmoe/hexo-theme-nexmoe",
-          "description": "🔥 A special Hexo theme focusing on pictures and images. Images tell stories, and Nexmoe makes them more vivid.",
-          "stargazers_count": 1734,
-          "forks_count": 250
-        },
-        {
-          "name": "hitokoto-api",
-          "full_name": "hitokoto-osc/hitokoto-api",
-          "html_url": "https://github.com/hitokoto-osc/hitokoto-api",
-          "description": "hitokoto api currently used in offical online service",
-          "stargazers_count": 587,
-          "forks_count": 82
-        },
-        {
-          "name": "sentences-bundle",
-          "full_name": "hitokoto-osc/sentences-bundle",
-          "html_url": "https://github.com/hitokoto-osc/sentences-bundle",
-          "description": "一言开源社区官方提供的语句库，系 hitokoto.cn 数据库打包集合。语句接口默认使用此库。",
-          "stargazers_count": 474,
-          "forks_count": 98
         },
         {
           "name": "DayBee",
@@ -228,22 +196,6 @@
           "description": "Desktop microphone recorder with real-time, on-device transcription, automatic audio segmentation, voice activity detection, and an MCP server for searching saved transcripts.",
           "stargazers_count": 437,
           "forks_count": 44
-        },
-        {
-          "name": "typecho-theme-nexmoe",
-          "full_name": "theme-nexmoe/typecho-theme-nexmoe",
-          "html_url": "https://github.com/theme-nexmoe/typecho-theme-nexmoe",
-          "description": "🔥 一个特别的 Typecho 主题",
-          "stargazers_count": 401,
-          "forks_count": 57
-        },
-        {
-          "name": "themes",
-          "full_name": "typecho-fans/themes",
-          "html_url": "https://github.com/typecho-fans/themes",
-          "description": "Typecho Fans主题作品目录",
-          "stargazers_count": 229,
-          "forks_count": 34
         },
         {
           "name": "vscode-monitor-pro",
@@ -302,14 +254,6 @@
           "forks_count": 11
         },
         {
-          "name": "FluxEz",
-          "full_name": "slmnb-lab/FluxEz",
-          "html_url": "https://github.com/slmnb-lab/FluxEz",
-          "description": "基于Next.js和Comfyui的Flux AI图像生成网站",
-          "stargazers_count": 62,
-          "forks_count": 11
-        },
-        {
           "name": "saladict-skin",
           "full_name": "nexmoe/saladict-skin",
           "html_url": "https://github.com/nexmoe/saladict-skin",
@@ -321,24 +265,17 @@
     }
   },
   "activity": {
-    "commits": 19794,
+    "commits": 19823,
     "prs": 433,
     "issues": 420,
-    "total": 20647,
+    "total": 20676,
     "contributed_to": 130
   },
   "star_sources": {
-    "owned": 12766,
-    "member": 19854,
-    "organization": 5611,
-    "organizations": {
-      "theme-nexmoe": 2182,
-      "typecho-fans": 2141,
-      "hitokoto-osc": 1135,
-      "slmnb-lab": 97,
-      "mixcm": 53,
-      "ComNergy": 3
-    }
+    "owned": 12767,
+    "member": 19862,
+    "organization": 0,
+    "organizations": {}
   },
-  "last_updated": "17 Dec 2026 · 00:40 UTC+8"
+  "last_updated": "17 Dec 2026 · 07:44 UTC+8"
 }

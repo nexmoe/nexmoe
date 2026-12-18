@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:45:55.664Z",
+  "generated_at": "2026-12-18T03:52:47.866Z",
   "pinned_repositories": [
     {
       "name": "MetriBee",
@@ -49,7 +49,7 @@
     "nexmoe/VidBee": 11344,
     "opentrends-io/opentrends": 67,
     "nexmoe/DayBee": 437,
-    "Huanshere/VideoLingo": 19677,
+    "Huanshere/VideoLingo": 19681,
     "nexmoe/vscode-monitor-pro": 223
   },
   "curated_repository_created_at": {
@@ -61,9 +61,9 @@
     "nexmoe/vscode-monitor-pro": "2023-10-04T11:24:39Z"
   },
   "totals": {
-    "followers": 712,
-    "stars": 32646,
-    "forks": 3230
+    "followers": 715,
+    "stars": 32650,
+    "forks": 3233
   },
   "scopes": {
     "owned": {
@@ -146,8 +146,8 @@
       ]
     },
     "member": {
-      "stars": 19876,
-      "forks": 2179,
+      "stars": 19880,
+      "forks": 2182,
       "count": 8,
       "repos": [
         {
@@ -155,8 +155,8 @@
           "full_name": "Huanshere/VideoLingo",
           "html_url": "https://github.com/Huanshere/VideoLingo",
           "description": "Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team | Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组",
-          "stargazers_count": 19677,
-          "forks_count": 2174
+          "stargazers_count": 19681,
+          "forks_count": 2177
         },
         {
           "name": "void",
@@ -169,8 +169,8 @@
       ]
     },
     "merged": {
-      "stars": 32646,
-      "forks": 3230,
+      "stars": 32650,
+      "forks": 3233,
       "count": 71,
       "repos": [
         {
@@ -178,8 +178,8 @@
           "full_name": "Huanshere/VideoLingo",
           "html_url": "https://github.com/Huanshere/VideoLingo",
           "description": "Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team | Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组",
-          "stargazers_count": 19677,
-          "forks_count": 2174
+          "stargazers_count": 19681,
+          "forks_count": 2177
         },
         {
           "name": "VidBee",
@@ -273,9 +273,9 @@
   },
   "star_sources": {
     "owned": 12770,
-    "member": 19876,
+    "member": 19880,
     "organization": 0,
     "organizations": {}
   },
-  "last_updated": "18 Dec 2026 · 05:45 UTC+8"
+  "last_updated": "18 Dec 2026 · 11:52 UTC+8"
 }

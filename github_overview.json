@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:47:34.722Z",
+  "generated_at": "2026-12-20T21:03:34.786Z",
   "pinned_repositories": [
     {
       "name": "MetriBee",
@@ -61,9 +61,9 @@
     "nexmoe/vscode-monitor-pro": "2023-10-04T11:24:39Z"
   },
   "totals": {
-    "followers": 723,
-    "stars": 32696,
-    "forks": 3239
+    "followers": 725,
+    "stars": 38307,
+    "forks": 4484
   },
   "scopes": {
     "owned": {
@@ -169,9 +169,9 @@
       ]
     },
     "merged": {
-      "stars": 32696,
-      "forks": 3239,
-      "count": 68,
+      "stars": 38307,
+      "forks": 4484,
+      "count": 143,
       "repos": [
         {
           "name": "VideoLingo",
@@ -190,12 +190,60 @@
           "forks_count": 882
         },
         {
+          "name": "plugins",
+          "full_name": "typecho-fans/plugins",
+          "html_url": "https://github.com/typecho-fans/plugins",
+          "description": "Typecho Fans插件作品目录",
+          "stargazers_count": 1903,
+          "forks_count": 590
+        },
+        {
+          "name": "hexo-theme-nexmoe",
+          "full_name": "theme-nexmoe/hexo-theme-nexmoe",
+          "html_url": "https://github.com/theme-nexmoe/hexo-theme-nexmoe",
+          "description": "🔥 A special Hexo theme focusing on pictures and images. Images tell stories, and Nexmoe makes them more vivid.",
+          "stargazers_count": 1733,
+          "forks_count": 249
+        },
+        {
+          "name": "hitokoto-api",
+          "full_name": "hitokoto-osc/hitokoto-api",
+          "html_url": "https://github.com/hitokoto-osc/hitokoto-api",
+          "description": "hitokoto api currently used in offical online service",
+          "stargazers_count": 587,
+          "forks_count": 83
+        },
+        {
+          "name": "sentences-bundle",
+          "full_name": "hitokoto-osc/sentences-bundle",
+          "html_url": "https://github.com/hitokoto-osc/sentences-bundle",
+          "description": "一言开源社区官方提供的语句库，系 hitokoto.cn 数据库打包集合。语句接口默认使用此库。",
+          "stargazers_count": 474,
+          "forks_count": 98
+        },
+        {
           "name": "DayBee",
           "full_name": "nexmoe/DayBee",
           "html_url": "https://github.com/nexmoe/DayBee",
           "description": "Desktop microphone recorder with real-time, on-device transcription, automatic audio segmentation, voice activity detection, and an MCP server for searching saved transcripts.",
           "stargazers_count": 438,
           "forks_count": 44
+        },
+        {
+          "name": "typecho-theme-nexmoe",
+          "full_name": "theme-nexmoe/typecho-theme-nexmoe",
+          "html_url": "https://github.com/theme-nexmoe/typecho-theme-nexmoe",
+          "description": "🔥 一个特别的 Typecho 主题",
+          "stargazers_count": 400,
+          "forks_count": 57
+        },
+        {
+          "name": "themes",
+          "full_name": "typecho-fans/themes",
+          "html_url": "https://github.com/typecho-fans/themes",
+          "description": "Typecho Fans主题作品目录",
+          "stargazers_count": 229,
+          "forks_count": 34
         },
         {
           "name": "vscode-monitor-pro",
@@ -254,6 +302,14 @@
           "forks_count": 11
         },
         {
+          "name": "FluxEz",
+          "full_name": "slmnb-lab/FluxEz",
+          "html_url": "https://github.com/slmnb-lab/FluxEz",
+          "description": "基于Next.js和Comfyui的Flux AI图像生成网站",
+          "stargazers_count": 62,
+          "forks_count": 11
+        },
+        {
           "name": "saladict-skin",
           "full_name": "nexmoe/saladict-skin",
           "html_url": "https://github.com/nexmoe/saladict-skin",
@@ -274,8 +330,15 @@
   "star_sources": {
     "owned": 12777,
     "member": 19919,
-    "organization": 0,
-    "organizations": {}
+    "organization": 5611,
+    "organizations": {
+      "theme-nexmoe": 2180,
+      "typecho-fans": 2142,
+      "hitokoto-osc": 1135,
+      "slmnb-lab": 98,
+      "mixcm": 53,
+      "ComNergy": 3
+    }
   },
-  "last_updated": "21 Dec 2026 · 00:47 UTC+8"
+  "last_updated": "21 Dec 2026 · 05:03 UTC+8"
 }

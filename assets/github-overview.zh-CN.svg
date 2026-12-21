@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" lang="zh-CN" width="840" height="264" viewBox="0 0 840 264" role="img" aria-labelledby="overview-title overview-desc">
 <title id="overview-title">Nexmoe 开源概览</title>
-<desc id="overview-desc">38,316 个 Star，726 位关注者，4,485 次复刻，143 个仓库，共 19,882 次提交</desc>
+<desc id="overview-desc">32,723 个 Star，731 位关注者，3,242 次复刻，68 个仓库，共 19,882 次提交</desc>
 <defs><clipPath id="bar"><rect width="400" height="8" rx="4"/></clipPath></defs>
 <style>
   text{font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums;fill:#171717}
@@ -24,11 +24,11 @@
 </style>
 
 <!-- Stars on the left; four supporting metrics in a 2 × 2 grid on the right -->
-<text class="hero" x="0" y="68">38,316</text>
-<text class="label" x="0" y="100">Star 总数 · 143 个仓库</text>
-<text class="stat" x="440" y="29">726</text>
+<text class="hero" x="0" y="68">32,723</text>
+<text class="label" x="0" y="100">Star 总数 · 68 个仓库</text>
+<text class="stat" x="440" y="29">731</text>
 <text class="label" x="440" y="47">关注者</text>
-<text class="stat" x="640" y="29">4,485</text>
+<text class="stat" x="640" y="29">3,242</text>
 <text class="label" x="640" y="47">复刻</text>
 <text class="stat" x="440" y="82">130</text>
 <text class="label" x="440" y="100">参与项目</text>
@@ -40,25 +40,25 @@
   <text class="title" x="0" y="0">Star 来源</text>
   <g transform="translate(0, 14)">
     <rect class="track" width="400" height="8" rx="4"/>
-    <g clip-path="url(#bar)"><rect class="tone0" x="0.00" y="0" width="133.39" height="8"/><rect class="tone1" x="133.39" y="0" width="208.04" height="8"/><rect class="tone2" x="341.42" y="0" width="58.58" height="8"/></g>
+    <g clip-path="url(#bar)"><rect class="tone0" x="0.00" y="0" width="156.22" height="8"/><rect class="tone1" x="156.22" y="0" width="243.78" height="8"/><rect class="tone2" x="400.00" y="0" width="0.00" height="8"/></g>
   </g>
   <g transform="translate(0, 48)">
     <circle class="tone0" cx="4" cy="-5" r="4"/>
     <text class="body" x="16" y="0">个人仓库</text>
-    <text class="body" text-anchor="end" x="330" y="0">12,777</text>
-    <text class="value" text-anchor="end" x="400" y="0">33.3%</text>
+    <text class="body" text-anchor="end" x="330" y="0">12,780</text>
+    <text class="value" text-anchor="end" x="400" y="0">39.1%</text>
   </g>
   <g transform="translate(0, 74)">
     <circle class="tone1" cx="4" cy="-5" r="4"/>
     <text class="body" x="16" y="0">成员 / 协作仓库</text>
-    <text class="body" text-anchor="end" x="330" y="0">19,928</text>
-    <text class="value" text-anchor="end" x="400" y="0">52.0%</text>
+    <text class="body" text-anchor="end" x="330" y="0">19,943</text>
+    <text class="value" text-anchor="end" x="400" y="0">60.9%</text>
   </g>
   <g transform="translate(0, 100)">
     <circle class="tone2" cx="4" cy="-5" r="4"/>
     <text class="body" x="16" y="0">组织仓库</text>
-    <text class="body" text-anchor="end" x="330" y="0">5,611</text>
-    <text class="value" text-anchor="end" x="400" y="0">14.6%</text>
+    <text class="body" text-anchor="end" x="330" y="0">0</text>
+    <text class="value" text-anchor="end" x="400" y="0">0.0%</text>
   </g>
 </g>
 <g transform="translate(440, 148)">

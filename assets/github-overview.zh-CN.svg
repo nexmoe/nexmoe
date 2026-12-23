@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" lang="zh-CN" width="840" height="264" viewBox="0 0 840 264" role="img" aria-labelledby="overview-title overview-desc">
 <title id="overview-title">Nexmoe 开源概览</title>
-<desc id="overview-desc">38,363 个 Star，733 位关注者，4,493 次复刻，144 个仓库，共 19,883 次提交</desc>
+<desc id="overview-desc">38,372 个 Star，734 位关注者，4,494 次复刻，144 个仓库，共 19,883 次提交</desc>
 <defs><clipPath id="bar"><rect width="400" height="8" rx="4"/></clipPath></defs>
 <style>
   text{font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums;fill:#171717}
@@ -24,11 +24,11 @@
 </style>
 
 <!-- Stars on the left; four supporting metrics in a 2 × 2 grid on the right -->
-<text class="hero" x="0" y="68">38,363</text>
+<text class="hero" x="0" y="68">38,372</text>
 <text class="label" x="0" y="100">Star 总数 · 144 个仓库</text>
-<text class="stat" x="440" y="29">733</text>
+<text class="stat" x="440" y="29">734</text>
 <text class="label" x="440" y="47">关注者</text>
-<text class="stat" x="640" y="29">4,493</text>
+<text class="stat" x="640" y="29">4,494</text>
 <text class="label" x="640" y="47">复刻</text>
 <text class="stat" x="440" y="82">130</text>
 <text class="label" x="440" y="100">参与项目</text>
@@ -45,19 +45,19 @@
   <g transform="translate(0, 48)">
     <circle class="tone0" cx="4" cy="-5" r="4"/>
     <text class="body" x="16" y="0">个人仓库</text>
-    <text class="body" text-anchor="end" x="330" y="0">12,784</text>
+    <text class="body" text-anchor="end" x="330" y="0">12,787</text>
     <text class="value" text-anchor="end" x="400" y="0">33.3%</text>
   </g>
   <g transform="translate(0, 74)">
     <circle class="tone1" cx="4" cy="-5" r="4"/>
     <text class="body" x="16" y="0">成员 / 协作仓库</text>
-    <text class="body" text-anchor="end" x="330" y="0">19,968</text>
+    <text class="body" text-anchor="end" x="330" y="0">19,973</text>
     <text class="value" text-anchor="end" x="400" y="0">52.1%</text>
   </g>
   <g transform="translate(0, 100)">
     <circle class="tone2" cx="4" cy="-5" r="4"/>
     <text class="body" x="16" y="0">组织仓库</text>
-    <text class="body" text-anchor="end" x="330" y="0">5,611</text>
+    <text class="body" text-anchor="end" x="330" y="0">5,612</text>
     <text class="value" text-anchor="end" x="400" y="0">14.6%</text>
   </g>
 </g>

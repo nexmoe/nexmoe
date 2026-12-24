@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T04:49:35.771Z",
+  "generated_at": "2026-12-24T13:12:30.679Z",
   "pinned_repositories": [
     {
       "name": "MetriBee",
@@ -46,10 +46,10 @@
   ],
   "curated_repository_stars": {
     "nexmoe/MetriBee": 21,
-    "nexmoe/VidBee": 11364,
+    "nexmoe/VidBee": 11365,
     "opentrends-io/opentrends": 67,
     "nexmoe/DayBee": 438,
-    "Huanshere/VideoLingo": 19790,
+    "Huanshere/VideoLingo": 19799,
     "nexmoe/vscode-monitor-pro": 222
   },
   "curated_repository_created_at": {
@@ -62,12 +62,12 @@
   },
   "totals": {
     "followers": 742,
-    "stars": 32779,
+    "stars": 32789,
     "forks": 3252
   },
   "scopes": {
     "owned": {
-      "stars": 12791,
+      "stars": 12792,
       "forks": 1053,
       "count": 63,
       "repos": [
@@ -76,7 +76,7 @@
           "full_name": "nexmoe/VidBee",
           "html_url": "https://github.com/nexmoe/VidBee",
           "description": "Download video and audio from 1000+ sites, transcribe locally with speaker labels, and summarize, translate, or chat with your media using your preferred AI provider.",
-          "stargazers_count": 11364,
+          "stargazers_count": 11365,
           "forks_count": 883
         },
         {
@@ -146,7 +146,7 @@
       ]
     },
     "member": {
-      "stars": 19988,
+      "stars": 19997,
       "forks": 2199,
       "count": 5,
       "repos": [
@@ -155,7 +155,7 @@
           "full_name": "Huanshere/VideoLingo",
           "html_url": "https://github.com/Huanshere/VideoLingo",
           "description": "Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team | Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组",
-          "stargazers_count": 19790,
+          "stargazers_count": 19799,
           "forks_count": 2194
         },
         {
@@ -169,7 +169,7 @@
       ]
     },
     "merged": {
-      "stars": 32779,
+      "stars": 32789,
       "forks": 3252,
       "count": 68,
       "repos": [
@@ -178,7 +178,7 @@
           "full_name": "Huanshere/VideoLingo",
           "html_url": "https://github.com/Huanshere/VideoLingo",
           "description": "Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team | Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组",
-          "stargazers_count": 19790,
+          "stargazers_count": 19799,
           "forks_count": 2194
         },
         {
@@ -186,7 +186,7 @@
           "full_name": "nexmoe/VidBee",
           "html_url": "https://github.com/nexmoe/VidBee",
           "description": "Download video and audio from 1000+ sites, transcribe locally with speaker labels, and summarize, translate, or chat with your media using your preferred AI provider.",
-          "stargazers_count": 11364,
+          "stargazers_count": 11365,
           "forks_count": 883
         },
         {
@@ -265,17 +265,17 @@
     }
   },
   "activity": {
-    "commits": 19883,
+    "commits": 19884,
     "prs": 433,
     "issues": 421,
-    "total": 20737,
+    "total": 20738,
     "contributed_to": 130
   },
   "star_sources": {
-    "owned": 12791,
-    "member": 19988,
+    "owned": 12792,
+    "member": 19997,
     "organization": 0,
     "organizations": {}
   },
-  "last_updated": "24 Dec 2026 · 12:49 UTC+8"
+  "last_updated": "24 Dec 2026 · 21:12 UTC+8"
 }

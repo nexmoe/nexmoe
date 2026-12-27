@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" lang="en" width="840" height="264" viewBox="0 0 840 264" role="img" aria-labelledby="overview-title overview-desc">
 <title id="overview-title">Nexmoe open-source overview</title>
-<desc id="overview-desc">38,450 stars, 756 followers, 4,506 forks, 19,886 commits across 144 repositories</desc>
+<desc id="overview-desc">38,460 stars, 757 followers, 4,509 forks, 19,896 commits across 144 repositories</desc>
 <defs><clipPath id="bar"><rect width="400" height="8" rx="4"/></clipPath></defs>
 <style>
   text{font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums;fill:#171717}
@@ -24,15 +24,15 @@
 </style>
 
 <!-- Stars on the left; four supporting metrics in a 2 × 2 grid on the right -->
-<text class="hero" x="0" y="68">38,450</text>
+<text class="hero" x="0" y="68">38,460</text>
 <text class="label" x="0" y="100">Total stars · 144 repositories</text>
-<text class="stat" x="440" y="29">756</text>
+<text class="stat" x="440" y="29">757</text>
 <text class="label" x="440" y="47">Followers</text>
-<text class="stat" x="640" y="29">4,506</text>
+<text class="stat" x="640" y="29">4,509</text>
 <text class="label" x="640" y="47">Forks</text>
 <text class="stat" x="440" y="82">130</text>
 <text class="label" x="440" y="100">Contributed to</text>
-<text class="stat" x="640" y="82">19,886</text>
+<text class="stat" x="640" y="82">19,896</text>
 <text class="label" x="640" y="100">Commits</text>
 
 <!-- Star sources sit under the stars, contributions under the activity metrics -->
@@ -40,18 +40,18 @@
   <text class="title" x="0" y="0">Star sources</text>
   <g transform="translate(0, 14)">
     <rect class="track" width="400" height="8" rx="4"/>
-    <g clip-path="url(#bar)"><rect class="tone0" x="0.00" y="0" width="133.14" height="8"/><rect class="tone1" x="133.14" y="0" width="208.44" height="8"/><rect class="tone2" x="341.58" y="0" width="58.42" height="8"/></g>
+    <g clip-path="url(#bar)"><rect class="tone0" x="0.00" y="0" width="133.14" height="8"/><rect class="tone1" x="133.14" y="0" width="208.46" height="8"/><rect class="tone2" x="341.59" y="0" width="58.41" height="8"/></g>
   </g>
   <g transform="translate(0, 48)">
     <circle class="tone0" cx="4" cy="-5" r="4"/>
     <text class="body" x="16" y="0">Owned repositories</text>
-    <text class="body" text-anchor="end" x="330" y="0">12,798</text>
+    <text class="body" text-anchor="end" x="330" y="0">12,801</text>
     <text class="value" text-anchor="end" x="400" y="0">33.3%</text>
   </g>
   <g transform="translate(0, 74)">
     <circle class="tone1" cx="4" cy="-5" r="4"/>
     <text class="body" x="16" y="0">Member / collaborator</text>
-    <text class="body" text-anchor="end" x="330" y="0">20,036</text>
+    <text class="body" text-anchor="end" x="330" y="0">20,043</text>
     <text class="value" text-anchor="end" x="400" y="0">52.1%</text>
   </g>
   <g transform="translate(0, 100)">
@@ -65,12 +65,12 @@
   <text class="title" x="0" y="0">Contributions</text>
   <g transform="translate(0, 14)">
     <rect class="track" width="400" height="8" rx="4"/>
-    <g clip-path="url(#bar)"><rect class="tone0" x="0.00" y="0" width="383.53" height="8"/><rect class="tone1" x="383.53" y="0" width="8.35" height="8"/><rect class="tone2" x="391.88" y="0" width="8.12" height="8"/></g>
+    <g clip-path="url(#bar)"><rect class="tone0" x="0.00" y="0" width="383.54" height="8"/><rect class="tone1" x="383.54" y="0" width="8.35" height="8"/><rect class="tone2" x="391.88" y="0" width="8.12" height="8"/></g>
   </g>
   <g transform="translate(0, 48)">
     <circle class="tone0" cx="4" cy="-5" r="4"/>
     <text class="body" x="16" y="0">Commits</text>
-    <text class="body" text-anchor="end" x="330" y="0">19,886</text>
+    <text class="body" text-anchor="end" x="330" y="0">19,896</text>
     <text class="value" text-anchor="end" x="400" y="0">95.9%</text>
   </g>
   <g transform="translate(0, 74)">

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T01:28:04.354Z",
+  "generated_at": "2026-12-29T14:30:27.913Z",
   "pinned_repositories": [
     {
       "name": "MetriBee",
@@ -46,10 +46,10 @@
   ],
   "curated_repository_stars": {
     "nexmoe/MetriBee": 23,
-    "nexmoe/VidBee": 11371,
+    "nexmoe/VidBee": 11373,
     "opentrends-io/opentrends": 67,
-    "nexmoe/DayBee": 439,
-    "Huanshere/VideoLingo": 19858,
+    "nexmoe/DayBee": 440,
+    "Huanshere/VideoLingo": 19866,
     "nexmoe/vscode-monitor-pro": 222
   },
   "curated_repository_created_at": {
@@ -61,14 +61,14 @@
     "nexmoe/vscode-monitor-pro": "2023-10-04T11:24:39Z"
   },
   "totals": {
-    "followers": 766,
-    "stars": 38472,
-    "forks": 4514
+    "followers": 767,
+    "stars": 38484,
+    "forks": 4511
   },
   "scopes": {
     "owned": {
-      "stars": 12800,
-      "forks": 1061,
+      "stars": 12803,
+      "forks": 1060,
       "count": 63,
       "repos": [
         {
@@ -76,15 +76,15 @@
           "full_name": "nexmoe/VidBee",
           "html_url": "https://github.com/nexmoe/VidBee",
           "description": "Download video and audio from 1000+ sites, transcribe locally with speaker labels, and summarize, translate, or chat with your media using your preferred AI provider.",
-          "stargazers_count": 11371,
-          "forks_count": 888
+          "stargazers_count": 11373,
+          "forks_count": 887
         },
         {
           "name": "DayBee",
           "full_name": "nexmoe/DayBee",
           "html_url": "https://github.com/nexmoe/DayBee",
           "description": "Desktop microphone recorder with real-time, on-device transcription, automatic audio segmentation, voice activity detection, and an MCP server for searching saved transcripts.",
-          "stargazers_count": 439,
+          "stargazers_count": 440,
           "forks_count": 46
         },
         {
@@ -146,8 +146,8 @@
       ]
     },
     "member": {
-      "stars": 20056,
-      "forks": 2207,
+      "stars": 20064,
+      "forks": 2208,
       "count": 5,
       "repos": [
         {
@@ -155,8 +155,8 @@
           "full_name": "Huanshere/VideoLingo",
           "html_url": "https://github.com/Huanshere/VideoLingo",
           "description": "Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team | Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组",
-          "stargazers_count": 19858,
-          "forks_count": 2202
+          "stargazers_count": 19866,
+          "forks_count": 2203
         },
         {
           "name": "void",
@@ -169,8 +169,8 @@
       ]
     },
     "merged": {
-      "stars": 38472,
-      "forks": 4514,
+      "stars": 38484,
+      "forks": 4511,
       "count": 144,
       "repos": [
         {
@@ -178,16 +178,16 @@
           "full_name": "Huanshere/VideoLingo",
           "html_url": "https://github.com/Huanshere/VideoLingo",
           "description": "Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team | Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组",
-          "stargazers_count": 19858,
-          "forks_count": 2202
+          "stargazers_count": 19866,
+          "forks_count": 2203
         },
         {
           "name": "VidBee",
           "full_name": "nexmoe/VidBee",
           "html_url": "https://github.com/nexmoe/VidBee",
           "description": "Download video and audio from 1000+ sites, transcribe locally with speaker labels, and summarize, translate, or chat with your media using your preferred AI provider.",
-          "stargazers_count": 11371,
-          "forks_count": 888
+          "stargazers_count": 11373,
+          "forks_count": 887
         },
         {
           "name": "plugins",
@@ -195,7 +195,7 @@
           "html_url": "https://github.com/typecho-fans/plugins",
           "description": "Typecho Fans插件作品目录",
           "stargazers_count": 1903,
-          "forks_count": 593
+          "forks_count": 591
         },
         {
           "name": "hexo-theme-nexmoe",
@@ -203,7 +203,7 @@
           "html_url": "https://github.com/theme-nexmoe/hexo-theme-nexmoe",
           "description": "🔥 A special Hexo theme focusing on pictures and images. Images tell stories, and Nexmoe makes them more vivid.",
           "stargazers_count": 1733,
-          "forks_count": 248
+          "forks_count": 247
         },
         {
           "name": "hitokoto-api",
@@ -226,7 +226,7 @@
           "full_name": "nexmoe/DayBee",
           "html_url": "https://github.com/nexmoe/DayBee",
           "description": "Desktop microphone recorder with real-time, on-device transcription, automatic audio segmentation, voice activity detection, and an MCP server for searching saved transcripts.",
-          "stargazers_count": 439,
+          "stargazers_count": 440,
           "forks_count": 46
         },
         {
@@ -234,7 +234,7 @@
           "full_name": "theme-nexmoe/typecho-theme-nexmoe",
           "html_url": "https://github.com/theme-nexmoe/typecho-theme-nexmoe",
           "description": "🔥 一个特别的 Typecho 主题",
-          "stargazers_count": 400,
+          "stargazers_count": 401,
           "forks_count": 57
         },
         {
@@ -328,11 +328,11 @@
     "contributed_to": 130
   },
   "star_sources": {
-    "owned": 12800,
-    "member": 20056,
-    "organization": 5616,
+    "owned": 12803,
+    "member": 20064,
+    "organization": 5617,
     "organizations": {
-      "theme-nexmoe": 2180,
+      "theme-nexmoe": 2181,
       "typecho-fans": 2142,
       "hitokoto-osc": 1139,
       "slmnb-lab": 99,
@@ -340,5 +340,5 @@
       "ComNergy": 3
     }
   },
-  "last_updated": "29 Dec 2026 · 09:27 UTC+8"
+  "last_updated": "29 Dec 2026 · 22:30 UTC+8"
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T04:52:41.830Z",
+  "generated_at": "2026-12-30T13:38:43.412Z",
   "pinned_repositories": [
     {
       "name": "MetriBee",
@@ -49,7 +49,7 @@
     "nexmoe/VidBee": 11374,
     "opentrends-io/opentrends": 67,
     "nexmoe/DayBee": 440,
-    "Huanshere/VideoLingo": 19876,
+    "Huanshere/VideoLingo": 19884,
     "nexmoe/vscode-monitor-pro": 222
   },
   "curated_repository_created_at": {
@@ -61,9 +61,9 @@
     "nexmoe/vscode-monitor-pro": "2023-10-04T11:24:39Z"
   },
   "totals": {
-    "followers": 768,
-    "stars": 38495,
-    "forks": 4514
+    "followers": 771,
+    "stars": 38505,
+    "forks": 4515
   },
   "scopes": {
     "owned": {
@@ -146,8 +146,8 @@
       ]
     },
     "member": {
-      "stars": 20074,
-      "forks": 2211,
+      "stars": 20082,
+      "forks": 2212,
       "count": 5,
       "repos": [
         {
@@ -155,8 +155,8 @@
           "full_name": "Huanshere/VideoLingo",
           "html_url": "https://github.com/Huanshere/VideoLingo",
           "description": "Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team | Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组",
-          "stargazers_count": 19876,
-          "forks_count": 2206
+          "stargazers_count": 19884,
+          "forks_count": 2207
         },
         {
           "name": "void",
@@ -169,8 +169,8 @@
       ]
     },
     "merged": {
-      "stars": 38495,
-      "forks": 4514,
+      "stars": 38505,
+      "forks": 4515,
       "count": 144,
       "repos": [
         {
@@ -178,8 +178,8 @@
           "full_name": "Huanshere/VideoLingo",
           "html_url": "https://github.com/Huanshere/VideoLingo",
           "description": "Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team | Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组",
-          "stargazers_count": 19876,
-          "forks_count": 2206
+          "stargazers_count": 19884,
+          "forks_count": 2207
         },
         {
           "name": "VidBee",
@@ -218,7 +218,7 @@
           "full_name": "hitokoto-osc/sentences-bundle",
           "html_url": "https://github.com/hitokoto-osc/sentences-bundle",
           "description": "一言开源社区官方提供的语句库，系 hitokoto.cn 数据库打包集合。语句接口默认使用此库。",
-          "stargazers_count": 475,
+          "stargazers_count": 476,
           "forks_count": 97
         },
         {
@@ -242,7 +242,7 @@
           "full_name": "typecho-fans/themes",
           "html_url": "https://github.com/typecho-fans/themes",
           "description": "Typecho Fans主题作品目录",
-          "stargazers_count": 229,
+          "stargazers_count": 230,
           "forks_count": 34
         },
         {
@@ -329,16 +329,16 @@
   },
   "star_sources": {
     "owned": 12804,
-    "member": 20074,
-    "organization": 5617,
+    "member": 20082,
+    "organization": 5619,
     "organizations": {
       "theme-nexmoe": 2181,
-      "typecho-fans": 2142,
-      "hitokoto-osc": 1139,
+      "typecho-fans": 2143,
+      "hitokoto-osc": 1140,
       "slmnb-lab": 99,
       "mixcm": 53,
       "ComNergy": 3
     }
   },
-  "last_updated": "30 Dec 2026 · 12:52 UTC+8"
+  "last_updated": "30 Dec 2026 · 21:38 UTC+8"
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:38:43.412Z",
+  "generated_at": "2026-12-31T00:00:29.779Z",
   "pinned_repositories": [
     {
       "name": "MetriBee",
@@ -46,10 +46,10 @@
   ],
   "curated_repository_stars": {
     "nexmoe/MetriBee": 23,
-    "nexmoe/VidBee": 11374,
+    "nexmoe/VidBee": 11378,
     "opentrends-io/opentrends": 67,
     "nexmoe/DayBee": 440,
-    "Huanshere/VideoLingo": 19884,
+    "Huanshere/VideoLingo": 19889,
     "nexmoe/vscode-monitor-pro": 222
   },
   "curated_repository_created_at": {
@@ -61,14 +61,14 @@
     "nexmoe/vscode-monitor-pro": "2023-10-04T11:24:39Z"
   },
   "totals": {
-    "followers": 771,
-    "stars": 38505,
-    "forks": 4515
+    "followers": 772,
+    "stars": 38513,
+    "forks": 4517
   },
   "scopes": {
     "owned": {
-      "stars": 12804,
-      "forks": 1060,
+      "stars": 12808,
+      "forks": 1061,
       "count": 63,
       "repos": [
         {
@@ -76,8 +76,8 @@
           "full_name": "nexmoe/VidBee",
           "html_url": "https://github.com/nexmoe/VidBee",
           "description": "Download video and audio from 1000+ sites, transcribe locally with speaker labels, and summarize, translate, or chat with your media using your preferred AI provider.",
-          "stargazers_count": 11374,
-          "forks_count": 887
+          "stargazers_count": 11378,
+          "forks_count": 888
         },
         {
           "name": "DayBee",
@@ -146,8 +146,8 @@
       ]
     },
     "member": {
-      "stars": 20082,
-      "forks": 2212,
+      "stars": 20087,
+      "forks": 2213,
       "count": 5,
       "repos": [
         {
@@ -155,8 +155,8 @@
           "full_name": "Huanshere/VideoLingo",
           "html_url": "https://github.com/Huanshere/VideoLingo",
           "description": "Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team | Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组",
-          "stargazers_count": 19884,
-          "forks_count": 2207
+          "stargazers_count": 19889,
+          "forks_count": 2208
         },
         {
           "name": "void",
@@ -169,8 +169,8 @@
       ]
     },
     "merged": {
-      "stars": 38505,
-      "forks": 4515,
+      "stars": 38513,
+      "forks": 4517,
       "count": 144,
       "repos": [
         {
@@ -178,16 +178,16 @@
           "full_name": "Huanshere/VideoLingo",
           "html_url": "https://github.com/Huanshere/VideoLingo",
           "description": "Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team | Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组",
-          "stargazers_count": 19884,
-          "forks_count": 2207
+          "stargazers_count": 19889,
+          "forks_count": 2208
         },
         {
           "name": "VidBee",
           "full_name": "nexmoe/VidBee",
           "html_url": "https://github.com/nexmoe/VidBee",
           "description": "Download video and audio from 1000+ sites, transcribe locally with speaker labels, and summarize, translate, or chat with your media using your preferred AI provider.",
-          "stargazers_count": 11374,
-          "forks_count": 887
+          "stargazers_count": 11378,
+          "forks_count": 888
         },
         {
           "name": "plugins",
@@ -210,7 +210,7 @@
           "full_name": "hitokoto-osc/hitokoto-api",
           "html_url": "https://github.com/hitokoto-osc/hitokoto-api",
           "description": "hitokoto api currently used in offical online service",
-          "stargazers_count": 589,
+          "stargazers_count": 588,
           "forks_count": 83
         },
         {
@@ -328,17 +328,17 @@
     "contributed_to": 130
   },
   "star_sources": {
-    "owned": 12804,
-    "member": 20082,
-    "organization": 5619,
+    "owned": 12808,
+    "member": 20087,
+    "organization": 5618,
     "organizations": {
       "theme-nexmoe": 2181,
       "typecho-fans": 2143,
-      "hitokoto-osc": 1140,
+      "hitokoto-osc": 1139,
       "slmnb-lab": 99,
       "mixcm": 53,
       "ComNergy": 3
     }
   },
-  "last_updated": "30 Dec 2026 · 21:38 UTC+8"
+  "last_updated": "31 Dec 2026 · 08:00 UTC+8"
 }

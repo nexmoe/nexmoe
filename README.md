@@ -32,10 +32,13 @@
   <a href="https://metribee.com"><img src="./assets/cards/nexmoe-metribee.svg" alt="MetriBee (★ 23, 2026-10-24) — A self-hosted Google Analytics 4 dashboard with real-time traffic, funnels, retention, Search Console integration, and a built-in MCP server." width="100%"></a>
 </p>
 <p>
-  <a href="https://vidbee.org"><img src="./assets/cards/nexmoe-vidbee.svg" alt="VidBee (★ 11,382, 2025-10-22) — Download video and audio from 1,000+ sites. Transcribe, summarize, translate, and chat with your media." width="100%"></a>
+  <a href="https://vidbee.org"><img src="./assets/cards/nexmoe-vidbee.svg" alt="VidBee (★ 11,384, 2025-10-22) — Download video and audio from 1,000+ sites. Transcribe, summarize, translate, and chat with your media." width="100%"></a>
 </p>
 <p>
-  <a href="https://github.com/Huanshere/VideoLingo"><img src="./assets/cards/huanshere-videolingo.svg" alt="VideoLingo (★ 19,900, 2024-08-09) — One-click AI subtitle cutting, translation, alignment, and dubbing." width="100%"></a>
+  <a href="https://github.com/Huanshere/VideoLingo"><img src="./assets/cards/huanshere-videolingo.svg" alt="VideoLingo (★ 19,910, 2024-08-09) — One-click AI subtitle cutting, translation, alignment, and dubbing." width="100%"></a>
+</p>
+<p>
+  <a href="https://github.com/nexmoe/BeePlayer"><img src="./assets/cards/nexmoe-beeplayer.svg" alt="BeePlayer (★ 0, 2027-01-01)" width="100%"></a>
 </p>
 </div>
 <!-- repositories ends -->

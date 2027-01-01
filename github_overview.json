@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:28:34.774Z",
+  "generated_at": "2027-01-01T23:14:12.614Z",
   "pinned_repositories": [
     {
       "name": "MetriBee",
@@ -12,14 +12,14 @@
       "name": "VidBee",
       "nameWithOwner": "nexmoe/VidBee",
       "description": "Download video and audio from 1000+ sites, transcribe locally with speaker labels, and summarize, translate, or chat with your media using your preferred AI provider.",
-      "stargazerCount": 11384,
+      "stargazerCount": 11385,
       "createdAt": "2025-10-22T13:43:42Z"
     },
     {
       "name": "VideoLingo",
       "nameWithOwner": "Huanshere/VideoLingo",
       "description": "Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team | Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组",
-      "stargazerCount": 19910,
+      "stargazerCount": 19919,
       "createdAt": "2024-08-09T11:19:52Z"
     },
     {
@@ -32,8 +32,8 @@
   ],
   "curated_repository_stars": {
     "nexmoe/MetriBee": 23,
-    "nexmoe/VidBee": 11384,
-    "Huanshere/VideoLingo": 19910,
+    "nexmoe/VidBee": 11385,
+    "Huanshere/VideoLingo": 19919,
     "nexmoe/BeePlayer": 0
   },
   "curated_repository_created_at": {
@@ -43,14 +43,14 @@
     "nexmoe/BeePlayer": "2027-01-01T10:34:40Z"
   },
   "totals": {
-    "followers": 774,
-    "stars": 38541,
-    "forks": 4518
+    "followers": 776,
+    "stars": 38551,
+    "forks": 4519
   },
   "scopes": {
     "owned": {
-      "stars": 12815,
-      "forks": 1062,
+      "stars": 12816,
+      "forks": 1061,
       "count": 64,
       "repos": [
         {
@@ -58,8 +58,8 @@
           "full_name": "nexmoe/VidBee",
           "html_url": "https://github.com/nexmoe/VidBee",
           "description": "Download video and audio from 1000+ sites, transcribe locally with speaker labels, and summarize, translate, or chat with your media using your preferred AI provider.",
-          "stargazers_count": 11384,
-          "forks_count": 888
+          "stargazers_count": 11385,
+          "forks_count": 887
         },
         {
           "name": "DayBee",
@@ -128,8 +128,8 @@
       ]
     },
     "member": {
-      "stars": 20108,
-      "forks": 2213,
+      "stars": 20117,
+      "forks": 2214,
       "count": 5,
       "repos": [
         {
@@ -137,8 +137,8 @@
           "full_name": "Huanshere/VideoLingo",
           "html_url": "https://github.com/Huanshere/VideoLingo",
           "description": "Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team | Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组",
-          "stargazers_count": 19910,
-          "forks_count": 2208
+          "stargazers_count": 19919,
+          "forks_count": 2209
         },
         {
           "name": "void",
@@ -151,8 +151,8 @@
       ]
     },
     "merged": {
-      "stars": 38541,
-      "forks": 4518,
+      "stars": 38551,
+      "forks": 4519,
       "count": 145,
       "repos": [
         {
@@ -160,16 +160,16 @@
           "full_name": "Huanshere/VideoLingo",
           "html_url": "https://github.com/Huanshere/VideoLingo",
           "description": "Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team | Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组",
-          "stargazers_count": 19910,
-          "forks_count": 2208
+          "stargazers_count": 19919,
+          "forks_count": 2209
         },
         {
           "name": "VidBee",
           "full_name": "nexmoe/VidBee",
           "html_url": "https://github.com/nexmoe/VidBee",
           "description": "Download video and audio from 1000+ sites, transcribe locally with speaker labels, and summarize, translate, or chat with your media using your preferred AI provider.",
-          "stargazers_count": 11384,
-          "forks_count": 888
+          "stargazers_count": 11385,
+          "forks_count": 887
         },
         {
           "name": "plugins",
@@ -177,7 +177,7 @@
           "html_url": "https://github.com/typecho-fans/plugins",
           "description": "Typecho Fans插件作品目录",
           "stargazers_count": 1903,
-          "forks_count": 591
+          "forks_count": 592
         },
         {
           "name": "hexo-theme-nexmoe",
@@ -310,8 +310,8 @@
     "contributed_to": 131
   },
   "star_sources": {
-    "owned": 12815,
-    "member": 20108,
+    "owned": 12816,
+    "member": 20117,
     "organization": 5618,
     "organizations": {
       "theme-nexmoe": 2181,
@@ -322,5 +322,5 @@
       "ComNergy": 3
     }
   },
-  "last_updated": "01 Jan 2027 · 22:28 UTC+8"
+  "last_updated": "02 Jan 2027 · 07:13 UTC+8"
 }

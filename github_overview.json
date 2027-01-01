@@ -1,68 +1,41 @@
 {
-  "generated_at": "2026-12-31T23:07:51.459Z",
+  "generated_at": "2027-01-01T05:17:22.519Z",
   "pinned_repositories": [
     {
       "name": "MetriBee",
       "nameWithOwner": "nexmoe/MetriBee",
       "description": "Self-hosted Google Analytics 4 dashboard with real-time traffic, funnels, retention, Search Console integration, and a built-in MCP server. Keep your existing GA4 tracking.",
-      "stargazerCount": 17,
+      "stargazerCount": 23,
       "createdAt": "2026-10-24T03:40:50Z"
     },
     {
       "name": "VidBee",
       "nameWithOwner": "nexmoe/VidBee",
       "description": "Download video and audio from 1000+ sites, transcribe locally with speaker labels, and summarize, translate, or chat with your media using your preferred AI provider.",
-      "stargazerCount": 11059,
+      "stargazerCount": 11382,
       "createdAt": "2025-10-22T13:43:42Z"
-    },
-    {
-      "name": "opentrends",
-      "nameWithOwner": "opentrends-io/opentrends",
-      "description": null,
-      "stargazerCount": 67,
-      "createdAt": "2026-05-10T02:57:55Z"
-    },
-    {
-      "name": "DayBee",
-      "nameWithOwner": "nexmoe/DayBee",
-      "description": "Desktop microphone recorder with real-time, on-device transcription, automatic audio segmentation, voice activity detection, and an MCP server for searching saved transcripts.",
-      "stargazerCount": 424,
-      "createdAt": "2026-02-01T02:10:43Z"
     },
     {
       "name": "VideoLingo",
       "nameWithOwner": "Huanshere/VideoLingo",
       "description": "Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team | Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组",
-      "stargazerCount": 19050,
+      "stargazerCount": 19900,
       "createdAt": "2024-08-09T11:19:52Z"
-    },
-    {
-      "name": "vscode-monitor-pro",
-      "nameWithOwner": "nexmoe/vscode-monitor-pro",
-      "description": "Monitor all the resources you care about. Be the coolest plugin.",
-      "stargazerCount": 221,
-      "createdAt": "2023-10-04T11:24:39Z"
     }
   ],
   "curated_repository_stars": {
     "nexmoe/MetriBee": 23,
     "nexmoe/VidBee": 11382,
-    "opentrends-io/opentrends": 67,
-    "nexmoe/DayBee": 440,
-    "Huanshere/VideoLingo": 19899,
-    "nexmoe/vscode-monitor-pro": 222
+    "Huanshere/VideoLingo": 19900
   },
   "curated_repository_created_at": {
     "nexmoe/MetriBee": "2026-10-24T03:40:50Z",
     "nexmoe/VidBee": "2025-10-22T13:43:42Z",
-    "opentrends-io/opentrends": "2026-05-10T02:57:55Z",
-    "nexmoe/DayBee": "2026-02-01T02:10:43Z",
-    "Huanshere/VideoLingo": "2024-08-09T11:19:52Z",
-    "nexmoe/vscode-monitor-pro": "2023-10-04T11:24:39Z"
+    "Huanshere/VideoLingo": "2024-08-09T11:19:52Z"
   },
   "totals": {
     "followers": 773,
-    "stars": 38527,
+    "stars": 38528,
     "forks": 4517
   },
   "scopes": {
@@ -146,7 +119,7 @@
       ]
     },
     "member": {
-      "stars": 20097,
+      "stars": 20098,
       "forks": 2214,
       "count": 5,
       "repos": [
@@ -155,7 +128,7 @@
           "full_name": "Huanshere/VideoLingo",
           "html_url": "https://github.com/Huanshere/VideoLingo",
           "description": "Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team | Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组",
-          "stargazers_count": 19899,
+          "stargazers_count": 19900,
           "forks_count": 2209
         },
         {
@@ -169,7 +142,7 @@
       ]
     },
     "merged": {
-      "stars": 38527,
+      "stars": 38528,
       "forks": 4517,
       "count": 144,
       "repos": [
@@ -178,7 +151,7 @@
           "full_name": "Huanshere/VideoLingo",
           "html_url": "https://github.com/Huanshere/VideoLingo",
           "description": "Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team | Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组",
-          "stargazers_count": 19899,
+          "stargazers_count": 19900,
           "forks_count": 2209
         },
         {
@@ -321,15 +294,15 @@
     }
   },
   "activity": {
-    "commits": 20186,
+    "commits": 20189,
     "prs": 433,
     "issues": 421,
-    "total": 21040,
+    "total": 21043,
     "contributed_to": 130
   },
   "star_sources": {
     "owned": 12812,
-    "member": 20097,
+    "member": 20098,
     "organization": 5618,
     "organizations": {
       "theme-nexmoe": 2181,
@@ -340,5 +313,5 @@
       "ComNergy": 3
     }
   },
-  "last_updated": "01 Jan 2027 · 07:07 UTC+8"
+  "last_updated": "01 Jan 2027 · 13:17 UTC+8"
 }

@@ -1,11 +1,11 @@
 {
-  "generated_at": "2027-01-02T04:47:30.324Z",
+  "generated_at": "2027-01-02T12:59:02.461Z",
   "pinned_repositories": [
     {
       "name": "BeePlayer",
       "nameWithOwner": "nexmoe/BeePlayer",
-      "description": null,
-      "stargazerCount": 0,
+      "description": "Open-source pure-native GPU media player for macOS, Windows, Linux, iOS, Android & TV — zero Electron. Powered by Go, libmpv & FFmpeg with Dolby Vision/HDR10+, Infuse-class poster wall & scraping, SMB/WebDAV/S3/Jellyfin/Emby/Plex, AI video assistant & MCP, 10-foot TV mode, plugin store, Danmaku, AirPlay 2, iCloud/E2EE sync & Studio LUT/scopes.",
+      "stargazerCount": 1,
       "createdAt": "2027-01-01T10:34:40Z"
     },
     {
@@ -26,15 +26,15 @@
       "name": "VideoLingo",
       "nameWithOwner": "Huanshere/VideoLingo",
       "description": "Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team | Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组",
-      "stargazerCount": 19920,
+      "stargazerCount": 19928,
       "createdAt": "2024-08-09T11:19:52Z"
     }
   ],
   "curated_repository_stars": {
-    "nexmoe/BeePlayer": 0,
+    "nexmoe/BeePlayer": 1,
     "nexmoe/MetriBee": 23,
     "nexmoe/VidBee": 11385,
-    "Huanshere/VideoLingo": 19920
+    "Huanshere/VideoLingo": 19928
   },
   "curated_repository_created_at": {
     "nexmoe/BeePlayer": "2027-01-01T10:34:40Z",
@@ -44,12 +44,12 @@
   },
   "totals": {
     "followers": 777,
-    "stars": 38552,
-    "forks": 4519
+    "stars": 38561,
+    "forks": 4520
   },
   "scopes": {
     "owned": {
-      "stars": 12816,
+      "stars": 12817,
       "forks": 1061,
       "count": 64,
       "repos": [
@@ -128,8 +128,8 @@
       ]
     },
     "member": {
-      "stars": 20118,
-      "forks": 2214,
+      "stars": 20126,
+      "forks": 2215,
       "count": 5,
       "repos": [
         {
@@ -137,8 +137,8 @@
           "full_name": "Huanshere/VideoLingo",
           "html_url": "https://github.com/Huanshere/VideoLingo",
           "description": "Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team | Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组",
-          "stargazers_count": 19920,
-          "forks_count": 2209
+          "stargazers_count": 19928,
+          "forks_count": 2210
         },
         {
           "name": "void",
@@ -151,8 +151,8 @@
       ]
     },
     "merged": {
-      "stars": 38552,
-      "forks": 4519,
+      "stars": 38561,
+      "forks": 4520,
       "count": 145,
       "repos": [
         {
@@ -160,8 +160,8 @@
           "full_name": "Huanshere/VideoLingo",
           "html_url": "https://github.com/Huanshere/VideoLingo",
           "description": "Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team | Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组",
-          "stargazers_count": 19920,
-          "forks_count": 2209
+          "stargazers_count": 19928,
+          "forks_count": 2210
         },
         {
           "name": "VidBee",
@@ -303,15 +303,15 @@
     }
   },
   "activity": {
-    "commits": 20550,
+    "commits": 20556,
     "prs": 433,
     "issues": 421,
-    "total": 21404,
+    "total": 21410,
     "contributed_to": 131
   },
   "star_sources": {
-    "owned": 12816,
-    "member": 20118,
+    "owned": 12817,
+    "member": 20126,
     "organization": 5618,
     "organizations": {
       "theme-nexmoe": 2181,
@@ -322,5 +322,5 @@
       "ComNergy": 3
     }
   },
-  "last_updated": "02 Jan 2027 · 12:47 UTC+8"
+  "last_updated": "02 Jan 2027 · 20:58 UTC+8"
 }

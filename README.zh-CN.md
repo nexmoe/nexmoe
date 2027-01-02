@@ -29,16 +29,16 @@
 <!-- repositories starts -->
 <div>
 <p>
+  <a href="https://github.com/nexmoe/BeePlayer"><img src="./assets/cards/nexmoe-beeplayer.zh-CN.svg" alt="BeePlayer (★ 0, 2027-01-01)" width="100%"></a>
+</p>
+<p>
   <a href="https://metribee.com"><img src="./assets/cards/nexmoe-metribee.zh-CN.svg" alt="MetriBee (★ 23, 2026-10-24) — 自托管的 Google Analytics 4 数据看板，支持实时流量、漏斗、留存、Search Console 集成与内置 MCP 服务。" width="100%"></a>
 </p>
 <p>
   <a href="https://vidbee.org"><img src="./assets/cards/nexmoe-vidbee.zh-CN.svg" alt="VidBee (★ 11,385, 2025-10-22) — 从 1,000 多个网站下载视频和音频，转写、总结、翻译媒体内容，还能围绕内容与 AI 对话。" width="100%"></a>
 </p>
 <p>
-  <a href="https://github.com/Huanshere/VideoLingo"><img src="./assets/cards/huanshere-videolingo.zh-CN.svg" alt="VideoLingo (★ 19,919, 2024-08-09) — 一键完成 AI 字幕切分、翻译、对齐与配音。" width="100%"></a>
-</p>
-<p>
-  <a href="https://github.com/nexmoe/BeePlayer"><img src="./assets/cards/nexmoe-beeplayer.zh-CN.svg" alt="BeePlayer (★ 0, 2027-01-01)" width="100%"></a>
+  <a href="https://github.com/Huanshere/VideoLingo"><img src="./assets/cards/huanshere-videolingo.zh-CN.svg" alt="VideoLingo (★ 19,920, 2024-08-09) — 一键完成 AI 字幕切分、翻译、对齐与配音。" width="100%"></a>
 </p>
 </div>
 <!-- repositories ends -->
